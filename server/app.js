@@ -13,9 +13,9 @@ const app=express();
 
 app.use(express.json());
 
-const allowedOrigin =
-  process.env.CLIENT_URL || "http://localhost:5173";
+const allowedOrigin = process.env.CLIENT_URL || "http://localhost:5173";
 
+console.log("CLIENT_URL:", JSON.stringify(allowedOrigin));
 app.use(cors({
   origin: allowedOrigin,
   credentials: true
